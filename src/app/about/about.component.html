@@ -1,0 +1,224 @@
+<div class="col-md-9" style="background:rgba(255, 255, 255, 0.5);">
+
+  <!--Start Profile Contacts-->
+  <div class="row margin-top-16 margin-bottom-16">
+      <div class="col-md-12">
+
+          <div class="panel panel-profile">
+              <div class="panel-heading overflow-hidden">
+                  <h1 class="panel-title heading-sm "><i class="icon-user"></i> {{ 'ABOUT' | translate }}	</h1>
+              </div>
+              <div class="panel-body">
+                  <div class="row">
+
+                      <div class="col-md-12">
+
+                          <div class="profile-about">
+                              <h4> {{ 'BIO' | translate }}</h4>
+                              <p>{{ 'ABOUT1' | translate }}</p>
+                              <p>{{ 'ABOUT2' | translate }}</p>
+                          </div>
+                          <hr>
+                          <div class="profile-about">
+                              <h4>{{ 'BASICINFORMATION' | translate }}</h4>
+
+                              <div class="table-responsive about-table">
+                                  <table class="table">
+                                      <tbody>
+                                          <tr>
+                                              <th>{{ 'WEB' | translate }}</th>
+                                              <td><a href="http://www.hamidrezaabdi.ir">www.hamidrezaabdi.ir</a> , <a href="http://alum.sharif.ir/~hamidrezaabdi">http://alum.sharif.ir/~hamidrezaabdi</a></td>
+                                          </tr>
+                                          <tr>
+                                              <th>{{ 'EMAIL' | translate }}</th>
+                                              <td>hamidrezaabdi [@] gmail [.] com ,  h_abdi [@] comp [.] iust [.] ac [.] ir, hamidrezaabdi [@] alum [.] sharif [.] ir</td>
+                                          </tr>
+                                          <tr>
+                                              <th>{{ 'PHONE' | translate }}</th>
+                                              <td>(+98)9360655008</td>
+                                          </tr>
+                                          <tr>
+                                              <th>{{ 'POSITION' | translate }}</th>
+                                              <td>{{ 'SOFTWAREDEVELOPER' | translate }}</td>
+                                          </tr>
+                                          <tr>
+                                              <th>{{ 'STATUS' | translate }}</th>
+                                              <td>{{ 'PHDSTUDENT' | translate }}</td>
+                                          </tr>
+                                          <tr>
+                                              <th>{{ 'SOCIAL' | translate }}</th>
+                                              <td>
+                                                  <ul class="list-inline social">
+                                                      <li><a href="https://www.instagram.com/hra1368/"><i class="fa fa-instagram"></i></a></li>
+                                                      <li><a href="https://twitter.com/hra1368"><i class="fa fa-twitter"></i></a></li>
+                                                      <li><a href="https://github.com/hra1368"><i class="fa fa-github"></i></a></li>
+                                                      <li><a href="https://stackoverflow.com/users/11702799/hamid"><i class="fa fa-stack-overflow"></i></a></li>
+                                                      <li><a href="https://www.linkedin.com/in/hamid-reza-abdi-5618b297"><i class="fa fa-linkedin"></i></a></li>
+                                                      <li><a href="https://facebook.com/hra1368"><i class="fa fa-facebook"></i></a></li>
+                                                  </ul>
+                                              </td>
+                                          </tr>
+                                      </tbody>
+                                  </table>
+                              </div>
+                          </div>
+                          <hr>
+                          <div class="profile-about">
+                              <h4>{{ 'PERSONALINFORMATION' | translate }}</h4>
+                              <div class="table-responsive">
+                                  <table class="table about-table">
+                                      <tbody>
+                                          <tr>
+                                              <th>{{ 'FULLNAME' | translate }}</th>
+                                              <td>{{ 'HAMIDREZAABDI' | translate }} </td>
+                                          </tr>
+                                          <tr>
+                                              <th>{{ 'BIRTHDATE' | translate }}</th>
+                                              <td>{{ 'DATE' | translate }} </td>
+                                          </tr>
+
+                                          <tr>
+                                              <th>{{ 'LANGUAGES' | translate }}</th>
+                                              <td>{{ 'PERSIANENGLISH' | translate }}</td>
+                                          </tr>
+                                          <tr>
+                                              <th>{{ 'CITY' | translate }}</th>
+                                              <td>{{ 'TEHRAN' | translate }}</td>
+                                          </tr>
+                                          <tr>
+                                              <th>{{ 'COUNTRY' | translate }}</th>
+                                              <td>{{ 'IRAN' | translate }}</td>
+                                          </tr>
+                                      </tbody>
+                                  </table>
+                              </div>
+                          </div><!--/profile-about-->
+                          <hr>
+                          <div class="profile-about">
+                              <h4>{{ 'SKILLS' | translate }}</h4>
+                              <div class="table-responsive">
+                                  <table class="table about-table">
+                                      <tbody>
+                                          <tr *ngFor="let item of (skills|async);">
+                                              <th>{{item.name}} {{item.percent}}%</th>
+                                              <td style="width:65%">
+                                                  <div class="progress progress-xs">
+                                                      <div class="progress-bar progress-bar-success" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" [style.width.%]=item.percent>
+                                                      </div>
+                                                  </div>
+                                              </td>
+                                          </tr>
+
+                                      </tbody>
+                                  </table>
+                              </div>
+                          </div><!--/profile-about-->
+
+                          <hr>
+                          <div class="profile-about">
+                              <h4>{{ 'WORKEXPERIENCE' | translate }}</h4>
+
+                              <ul class="timeline-2 work-experience">
+                                  <li>
+                                      <p class="timeline-time"><span>{{ 'SOFTWAREDEVELOPER' | translate }}</span> <span>{{ '2014-2019' | translate }}</span></p>
+                                      <i class="timeline-icon rounded hidden-xs"></i>
+                                      <div class="timeline-label">
+                                          <h2>{{ 'FANAVARANDANSHGERCOMPANY' | translate }}</h2>
+                                          <div class="row">
+                                              <div class="col-md-12">
+                                                  <p></p>
+                                                  <p></p>
+                                              </div>
+                                          </div>
+                                      </div>
+                                  </li>
+                                  <li>
+                                      <p class="timeline-time"><span>{{ 'SOFTWAREDEVELOPER' | translate }}</span> <span>{{ '2012-2014' | translate }}</span></p>
+                                      <i class="timeline-icon rounded hidden-xs"></i>
+                                      <div class="timeline-label">
+                                          <h2>{{ 'INFORMATIONSYSTEMCOMPANY' | translate }}</h2>
+                                          <div class="row">
+                                              <div class="col-md-12">
+                                                  <p></p>
+                                                  <p></p>
+                                              </div>
+                                          </div>
+                                      </div>
+                                  </li>
+                              </ul>
+
+
+                          </div><!--/profile-about-->
+
+
+                          <hr>
+                          <div class="profile-about">
+                              <h4>{{ 'EDUCATIONATTENDED' | translate }} </h4>
+
+                              <ul class="timeline-2 work-experience">
+                                  <li>
+                                      <p class="timeline-time"><span>{{ 'COMPUTERENGINEERING' | translate }}</span> <span>{{ '2014-PRESENT' | translate }}</span></p>
+                                      <i class="timeline-icon rounded hidden-xs"></i>
+                                      <div class="timeline-label">
+                                          <h2>{{ 'IUST' | translate }}</h2>
+                                          <div class="row">
+                                              <div class="col-md-12">
+                                                  <p>{{ 'IUSTDES' | translate }}</p>
+                                              </div>
+                                          </div>
+                                      </div>
+                                  </li>
+                                  <li>
+                                      <p class="timeline-time"><span>{{ 'COMPUTERENGINEERING' | translate }}</span> <span>{{ '2012-2014' | translate }}</span></p>
+                                      <i class="timeline-icon rounded hidden-xs"></i>
+                                      <div class="timeline-label">
+                                          <h2>{{ 'SHARIF' | translate }}</h2>
+                                          <div class="row">
+                                              <div class="col-md-12">
+                                                  <p>{{ 'SHARIFDES' | translate }}</p>
+                                              </div>
+                                          </div>
+                                      </div>
+                                  </li>
+                                  <li>
+                                      <p class="timeline-time"><span>{{ 'COMPUTERENGINEERING' | translate }}</span> <span>{{ '2008-2012' | translate }}</span></p>
+                                      <i class="timeline-icon rounded hidden-xs"></i>
+                                      <div class="timeline-label">
+                                          <h2>{{ 'KASHAN' | translate }}</h2>
+                                          <div class="row">
+                                              <div class="col-md-12">
+                                                  <p>{{ 'KASHANDES' | translate }}</p>
+                                              </div>
+                                          </div>
+                                      </div>
+                                  </li>
+                                  <li>
+                                      <p class="timeline-time"><span>{{ 'HIGHSCHOOL' | translate }}</span> <span>{{ '2007' | translate }}</span></p>
+                                      <i class="timeline-icon rounded hidden-xs"></i>
+                                      <div class="timeline-label">
+                                          <h2>{{ 'MOHTASHAMI' | translate }}</h2>
+                                          <div class="row">
+                                              <div class="col-md-12">
+                                                  <p>{{ 'MOHTASHAMIDES' | translate }}</p>
+                                              </div>
+                                          </div>
+                                      </div>
+                                  </li>
+                              </ul>
+
+
+                          </div><!--/profile-about-->
+
+                      </div><!--col-md-12-->
+                  </div><!--/row-->
+              </div><!--/panel-body-->
+          </div>
+
+      </div>
+
+  </div><!--/row-->
+  <!--End Profile Contacts-->
+
+
+</div>
+

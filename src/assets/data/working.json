@@ -1,0 +1,62 @@
+[
+  {"en":"Develop \"Online Judge\" for local ACM competition in Kashan University 2010.",
+   "fa":"توسعه 'داور آنلاین' برای مسابقات داخلی acm دانشگاه کاشان 1389  "
+  },
+  {"en":"Develop \"Online Payment\" and \"course pre reserve\" for student portal of Kashan University 2011.",
+    "fa":"توسعه 'پرداخت آنلاین' و 'پیش رزور دروس' برای پرتال دانشجویان دانشگاه کاشان 1390"
+  },
+  {"en":"Develop \"IDS Software for Scada\" from M.S. Thesis 2014 ",
+    "fa":"توسعه 'سیستم تشخیص نفوذ برای اسکادا' برای پایان نامه کارشناسی ارشد"
+  },
+  {"en":"Develop \"Native Android Messenger\" for IS.Iran ",
+    "fa":"توسعه 'پیام رسان بومی' برای شرکت ایزایران"
+  },
+  {"en":"Develop \"Android Secure File Manager\" for SaAfta ",
+    "fa":"توسعه 'مدیریت فایل امن اندروید' برای شرکت صاافتا"
+  },
+  {"en":"Develop \"DataCenter User Manager (sampad)\" for Basij ",
+    "fa":"توسعه 'سامانه مدیریت کاربران دیتاسنتر' برای سازمان بسیج"
+  },
+  {"en":"Develop \"Cyber threat system simulation\" for Passive Defence ",
+    "fa":"توسعه 'سامانه شبیه ساز تهدیدات سایبری' برای پدافند غیرعامل"
+  },
+  {"en":"Develop \"Internet Voting\" for Ministry of Health and Medical Education ",
+    "fa":"توسعه 'سامانه انتخابات الکترونیک' برای وزارت بهداشت، درمان و آموزش پزشكي"
+  },
+  {"en":"Develop \"BI and Reporter for Foreign exchange portal\" for Central Bank of the Islamic Republic of Iran ",
+    "fa":"توسعه بخش 'گزارش ساز پرتال ارزی' برای بانک مرکزی جمهوری اسلامی "
+  },
+  {"en":"Fair Knowledge of Voip and familiar to \"freeswitch\" and \"kamailio\"",
+    "fa":"آشنا با تکنولوژِی voip و نرم افزار های freeswitch و komailio "
+  },
+  {"en":"Familiar to MPC555 processor and AVR microcontroller family and Develop embedded OS.",
+    "fa":"آشنا به پردازنده mpc555و میکروکنترلر avr و سیستم عامل های نهفته "
+  },
+  {"en":"Fair knowledge of Linux Operating system (centos, Ubuntu), Windows Server, windows",
+    "fa":" آشنا به سیستم عامل لینوکس (centos, ubuntu)، ویندوز سرور، ویندوز"
+  },
+  {"en":"Fair knowledge of HTML5, CSS3, Bootstrap, JavaScript ,Type Script , Angular, React, Redux, Jquery, Yarn ",
+    "fa":"آشنا با HTML5, CSS3, Bootstrap, JavaScript ,Type Script , Angular, React, Redux, Jquery, Yarn"
+  },
+  {"en":"Fair knowledge of Spring Boot, Spring Security, JavaLite, Netflix Oss ,consul , Gradle, Maven, Thymeleaf, Freemarker, JasperReport, jhipster, Tomcat, Quartz   ",
+    "fa":"آشنا با Spring Boot, Spring Security, JavaLite, Netflix Oss ,consul , Gradle, Maven, Thymeleaf, Freemarker, JasperReport, jhipster, Tomcat, Quartz "
+  },
+  {"en":"Fair knowledge of ORM, Hibernet, JPA, Querydsl, Liquibase, Mysql, mariaDb, Postgres, MS SQL, Oracle ",
+    "fa":"آشنا با ORM, Hibernet, JPA, Querydsl, Liquibase, Mysql, mariaDb, Postgres, MS SQL, Oracle"
+  },
+  {"en":"Fair knowledge of DevExpress, Telerik, yFiles, QT",
+    "fa":"آشنا با DevExpress, Telerik, yFiles, QT "
+  },
+  {"en":"Fair knowledge of Docker, Kubernetes, AWS, ESX6, vSphere, vCenter, MikroTik",
+    "fa":"آشنا با Docker, Kubernetes, AWS, ESX, vSphere, vCenter, MikroTik "
+  },
+  {"en":"Fair knowledge of SVN, Git, IntelliJ, Android Studio, Eclipse, Microsoft Visual Studio, Visual Studio Code, Qt Creator ",
+    "fa":"آشنا با SVN, Git, IntelliJ, Android Studio, Eclipse, Microsoft Visual Studio, Visual Studio Code, Qt Creator "
+  },
+  {"en":"Fair knowledge of SonarQube, JMeter, Nmap, Wireshark, OpenVAS, Acunetix, Metasploit ",
+    "fa":"آشنا با SonarQube, JMeter, Nmap, Wireshark, OpenVAS, Acunetix, Metasploit "
+  },
+  {"en":"Fair knowledge of Microsoft Office (Word, Excel, PowerPoint, Access), Microsoft Visio, Visual Paradigm, Understand ",
+    "fa":"آشنا با Microsoft Office (Word, Excel, PowerPoint, Access), Microsoft Visio, Visual Paradigm, Understand "
+  }
+]

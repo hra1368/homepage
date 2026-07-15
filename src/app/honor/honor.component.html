@@ -1,0 +1,38 @@
+<div class="col-md-9" style="background:rgba(255, 255, 255, 0.5);">
+
+  <!--Start Profile Contacts-->
+  <div class="row margin-top-16 margin-bottom-16">
+      <div class="col-md-12">
+
+          <div class="panel panel-profile">
+              <div class="panel-heading overflow-hidden">
+                  <h1 class="panel-title heading-sm "><i class="fa fa-mortar-board"></i> {{ 'HONORAWARDS' | translate }} </h1>
+              </div>
+              <div class="panel-body">
+                  <div class="row">
+
+                      <div class="col-md-12">
+
+                          <div class="profile-about">
+                              <h3> {{ 'HONORAWARDS' | translate }}</h3>
+                              <ul class="c_content">
+                                  <li *ngFor="let item of (honors|async);" >
+                                      <h5 *ngIf="isPersian()">{{item.fa}}</h5>
+                                      <h5 *ngIf="!isPersian()">{{item.en}}</h5>
+                                  </li>
+                              </ul>
+                          </div>
+
+                      </div><!--col-md-12-->
+                  </div><!--/row-->
+              </div><!--/panel-body-->
+          </div>
+
+      </div>
+
+  </div><!--/row-->
+  <!--End Profile Contacts-->
+
+
+</div>
+

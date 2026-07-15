@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+<url>
+  <loc>https://hamidrezaabdi.ir/</loc>
+  <lastmod>2019-06-21T13:16:58+00:00</lastmod>
+  <changefreq>daily</changefreq>
+  <priority>1.0000</priority>
+</url>
+  <url>
+       <loc>https://hamidrezaabdi.ir/en/about</loc>
+       <lastmod>2019-06-21T13:16:58+00:00</lastmod>
+       <changefreq>daily</changefreq>
+       <priority>0.9500</priority>
+  </url>
+  <url>
+       <loc>https://hamidrezaabdi.ir/fa/about</loc>
+       <lastmod>2019-06-21T13:16:58+00:00</lastmod>
+       <changefreq>daily</changefreq>
+       <priority>0.9500</priority>
+  </url>
+    <url>
+       <loc>https://hamidrezaabdi.ir/en/honor</loc>
+       <lastmod>2019-06-21T13:16:58+00:00</lastmod>
+       <changefreq>daily</changefreq>
+       <priority>0.9500</priority>
+  </url>
+      <url>
+       <loc>https://hamidrezaabdi.ir/fa/honor</loc>
+       <lastmod>2019-06-21T13:16:58+00:00</lastmod>
+       <changefreq>daily</changefreq>
+       <priority>0.9500</priority>
+  </url>
+  <url>
+       <loc>https://hamidrezaabdi.ir/en/experience</loc>
+       <lastmod>2019-06-21T13:16:58+00:00</lastmod>
+       <changefreq>daily</changefreq>
+       <priority>0.9500</priority>
+  </url>
+    <url>
+       <loc>https://hamidrezaabdi.ir/fa/experience</loc>
+       <lastmod>2019-06-21T13:16:58+00:00</lastmod>
+       <changefreq>daily</changefreq>
+       <priority>0.9500</priority>
+  </url>
+    <url>
+       <loc>https://hamidrezaabdi.ir/en/gallery</loc>
+       <lastmod>2019-06-21T13:16:58+00:00</lastmod>
+       <changefreq>daily</changefreq>
+       <priority>0.9500</priority>
+  </url>
+  <url>
+       <loc>https://hamidrezaabdi.ir/fa/gallery</loc>
+       <lastmod>2019-06-21T13:16:58+00:00</lastmod>
+       <changefreq>daily</changefreq>
+       <priority>0.9500</priority>
+  </url>
+  <url>
+       <loc>https://hamidrezaabdi.ir/fa</loc>
+       <lastmod>2019-06-21T13:16:58+00:00</lastmod>
+       <changefreq>daily</changefreq>
+       <priority>0.9500</priority>
+  </url>
+    <url>
+       <loc>https://hamidrezaabdi.ir/en</loc>
+       <lastmod>2019-06-21T13:16:58+00:00</lastmod>
+       <changefreq>daily</changefreq>
+       <priority>0.9500</priority>
+  </url>
+</urlset>
